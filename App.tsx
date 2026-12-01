@@ -229,7 +229,7 @@ const DEFAULT_PREFS: AppPreferences = {
   drivingMode: false,
   darkMode: true,
   sttLanguage: 'system',
-  sttMode: 'auto',
+  sttMode: 'offline',
   appLanguage: 'system',
   maxIterations: 10,
   maxSubAgentIterations: 8,
